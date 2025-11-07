@@ -65,20 +65,11 @@ When prompted, enter a topic (examples):
 
 - If the script prints `No summary found` or `No headings found`: the script searches the article's main content area; some pages (redirects, stubs, or disambiguation pages) won't contain the expected structure.
 
-## Notes & next steps
-
-- For repeated or larger-scale scraping consider using the MediaWiki API rather than HTML scraping.
-- Add a `requirements.txt` if you prefer pinned dependencies:
 
 ```
 requests
 beautifulsoup4
 ```
 
-- If you'd like, I can:
-  - Add a `requirements.txt` and a small test harness.
-  - Improve the script to fetch via the MediaWiki API as a fallback when direct fetches are blocked.
-
----
 
 If you want the README to include a short snippet showing how to fix a 403 directly in `web_scraping.py`, tell me and I will add it (or I can reapply the previously proposed robust fetch with API fallback).
